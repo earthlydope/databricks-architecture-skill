@@ -1,0 +1,1042 @@
+{
+ "note": "Current Databricks product names with aliases and former names, as of the dates in references/research-log.md. Status is NOT recorded here: see the service register.",
+ "names_fetched_on": "2026-12-09",
+ "services": [
+  {
+   "name": "Databricks Data + AI Platform",
+   "category": "Platform",
+   "aliases": [
+    "Data + AI Platform",
+    "Databricks platform"
+   ],
+   "old_names": [
+    "Databricks Lakehouse Platform",
+    "Lakehouse Platform",
+    "Databricks Data Intelligence Platform",
+    "Data Intelligence Platform"
+   ],
+   "label_aliases": [],
+   "note": "[v] Docs rename table (read 9 Dec 2026): current name \"Data + AI Platform\". The Databricks marketing site still used older wording (Delta Sharing) on the same date: the documentation wins.",
+   "curated": true
+  },
+  {
+   "name": "Databricks account",
+   "category": "Admin",
+   "aliases": [
+    "account console",
+    "account-level"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "account"
+   ],
+   "note": "Holds workspaces, Unity Catalog metastores, users, groups and billing. Account-level URLs: Public Preview 9 Dec 2026 [v].",
+   "curated": true
+  },
+  {
+   "name": "Workspace",
+   "category": "Platform",
+   "aliases": [
+    "Databricks workspace"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "workspace"
+   ],
+   "note": "An environment for notebooks, jobs, compute and data access. Serverless workspaces exist [v: deployment guide, 9 Dec 2026].",
+   "curated": true
+  },
+  {
+   "name": "Control plane",
+   "category": "Platform",
+   "aliases": [
+    "Databricks control plane"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "control plane"
+   ],
+   "note": "Databricks-managed back end: web application, REST API, job scheduling [v: networking overview].",
+   "curated": true
+  },
+  {
+   "name": "Classic compute plane",
+   "category": "Compute",
+   "aliases": [
+    "classic compute",
+    "classic compute plane"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "classic compute"
+   ],
+   "note": "Compute in the customer's own cloud account and network [v: networking overview].",
+   "curated": true
+  },
+  {
+   "name": "Serverless compute plane",
+   "category": "Compute",
+   "aliases": [
+    "serverless compute",
+    "serverless compute plane",
+    "Serverless"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "serverless"
+   ],
+   "note": "Databricks-managed compute connected to customer resources through egress controls and private connectivity [v: networking overview].",
+   "curated": true
+  },
+  {
+   "name": "Unity Catalog",
+   "category": "Governance",
+   "aliases": [
+    "UC",
+    "Unity Catalog metastore",
+    "metastore"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Unity Catalog"
+   ],
+   "note": "Central data and AI governance for all workspaces. New accounts created after 18 Dec 2025 use Unity Catalog exclusively: no DBFS root or mounts, no Hive metastore, no no-isolation shared compute [v: 19 Dec 2025 release note].",
+   "curated": true
+  },
+  {
+   "name": "Catalog Explorer",
+   "category": "Governance",
+   "aliases": [],
+   "old_names": [
+    "Data Explorer"
+   ],
+   "label_aliases": [
+    "Data Explorer"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Delta Lake",
+   "category": "Data engineering",
+   "aliases": [
+    "Delta tables",
+    "Delta table"
+   ],
+   "old_names": [
+    "Databricks Delta"
+   ],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Apache Iceberg tables",
+   "category": "Data engineering",
+   "aliases": [
+    "Iceberg",
+    "managed Iceberg tables",
+    "Iceberg tables"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Sharing managed Iceberg tables GA 14 Aug 2026.",
+   "curated": true
+  },
+  {
+   "name": "Apache Spark",
+   "category": "Data engineering",
+   "aliases": [
+    "Spark"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Photon",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [
+    "Delta Engine"
+   ],
+   "label_aliases": [
+    "Delta Engine"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks Runtime",
+   "category": "Compute",
+   "aliases": [
+    "DBR",
+    "Databricks Runtime version"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Docs list DBR 19, 18 LTS, 17.3 LTS, 16.4 LTS, 15.4 LTS as latest (read 9 Dec 2026). LTS support ends three years after GA; end of life about six months after end of support.",
+   "curated": true
+  },
+  {
+   "name": "All-purpose compute",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [
+    "Interactive cluster"
+   ],
+   "label_aliases": [
+    "Interactive cluster"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Job compute",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [
+    "Automated cluster"
+   ],
+   "label_aliases": [
+    "Automated cluster"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Standard access mode",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [
+    "Shared access mode"
+   ],
+   "label_aliases": [
+    "Shared access mode"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Dedicated access mode",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [
+    "Single user access mode"
+   ],
+   "label_aliases": [
+    "Single user access mode"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "SQL warehouse",
+   "category": "Compute",
+   "aliases": [
+    "SQL warehouses",
+    "serverless SQL warehouse",
+    "serverless SQL warehouses"
+   ],
+   "old_names": [
+    "SQL endpoint"
+   ],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Git folders",
+   "category": "Developer tools",
+   "aliases": [],
+   "old_names": [
+    "Databricks Repos"
+   ],
+   "label_aliases": [
+    "Databricks Repos"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks AI Runtime",
+   "category": "AI and ML",
+   "aliases": [
+    "AI Runtime",
+    "AIR"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "serverless GPU"
+   ],
+   "note": "[v] 13 Oct 2026 release note: Databricks AI Runtime SDK replaces `serverless_gpu`.",
+   "curated": true
+  },
+  {
+   "name": "Lakeflow Connect",
+   "category": "Data engineering",
+   "aliases": [
+    "Lakeflow Connect connectors",
+    "managed connectors"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "Managed ingestion connectors for enterprise applications and databases, governed by Unity Catalog; individual connectors are GA or Beta (for example TeamDesk Beta 8 Dec 2026, SFTP GA 22 Jul 2026) [v].",
+   "curated": true
+  },
+  {
+   "name": "Lakeflow pipelines",
+   "category": "Data engineering",
+   "aliases": [
+    "Lakeflow pipeline",
+    "pipelines",
+    "Lakeflow Spark Declarative Pipelines",
+    "Spark Declarative Pipelines"
+   ],
+   "old_names": [
+    "Delta Live Tables",
+    "DLT",
+    "Lakeflow Declarative Pipelines"
+   ],
+   "label_aliases": [],
+   "note": "[v] Docs rename table (9 Dec 2026): current name \"Lakeflow pipeline\". The 12 Nov 2025 release note announced \"Lakeflow Spark Declarative Pipelines\" (renamed from Lakeflow Declarative Pipelines). Both appear in current material: say which one you use.",
+   "curated": true
+  },
+  {
+   "name": "Lakeflow Jobs",
+   "category": "Data engineering",
+   "aliases": [
+    "Jobs",
+    "Lakeflow Job"
+   ],
+   "old_names": [
+    "Databricks Workflows",
+    "Databricks Jobs"
+   ],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Lakeflow Designer",
+   "category": "Data engineering",
+   "aliases": [
+    "Designer"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Public Preview 22 Apr 2026; GA 16 Jun 2026 (visual no-code data preparation, governed by Unity Catalog).",
+   "curated": true
+  },
+  {
+   "name": "Auto Loader",
+   "category": "Data engineering",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [
+    "Auto Loader"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Zerobus Ingest",
+   "category": "Data engineering",
+   "aliases": [
+    "Zerobus"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Zerobus"
+   ],
+   "note": "[v] Zerobus Ingest into streaming tables GA 26 Aug 2026.",
+   "curated": true
+  },
+  {
+   "name": "Structured Streaming",
+   "category": "Data engineering",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AUTO CDC",
+   "category": "Data engineering",
+   "aliases": [],
+   "old_names": [
+    "APPLY CHANGES"
+   ],
+   "label_aliases": [
+    "APPLY CHANGES"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Lakeflow Pipelines Editor",
+   "category": "Data engineering",
+   "aliases": [],
+   "old_names": [
+    "Multi-file editor"
+   ],
+   "label_aliases": [
+    "Multi-file editor"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks SQL",
+   "category": "SQL and analytics",
+   "aliases": [
+    "DBSQL"
+   ],
+   "old_names": [
+    "SQL Analytics"
+   ],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AI/BI dashboards",
+   "category": "SQL and analytics",
+   "aliases": [
+    "AI/BI dashboard"
+   ],
+   "old_names": [
+    "Lakeview"
+   ],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Genie One",
+   "category": "SQL and analytics",
+   "aliases": [],
+   "old_names": [
+    "Databricks One"
+   ],
+   "label_aliases": [
+    "Genie One"
+   ],
+   "note": "[v] Docs rename table (9 Dec 2026). Release notes: \"Databricks One renamed to Genie\" (27 Apr 2026), then \"Genie renamed to Genie One\" (9 Jun 2026): three names in two months, so ask which one the audience knows. Free usage of Genie One and Genie Agents extended through 31 Jan 2027 (3 Aug 2026 release note).",
+   "curated": true
+  },
+  {
+   "name": "Genie Agents",
+   "category": "AI and ML",
+   "aliases": [
+    "Genie Agent"
+   ],
+   "old_names": [
+    "Genie Spaces"
+   ],
+   "label_aliases": [
+    "Genie Agents"
+   ],
+   "note": "[v] 8 Jul 2026 release note: \"Genie Spaces are now called Genie Agents\"; capabilities unchanged.",
+   "curated": true
+  },
+  {
+   "name": "Genie Code",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [
+    "Databricks Assistant"
+   ],
+   "label_aliases": [
+    "Databricks Assistant"
+   ],
+   "note": "[v] 11 Mar 2026 release note: \"Databricks Assistant is now Genie Code\"; Agent mode GA the same day; full-page Genie Code GA 4 Aug 2026.",
+   "curated": true
+  },
+  {
+   "name": "Genie Migrate",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [
+    "agentic code converter"
+   ],
+   "note": "[v] GA for SQL conversion 15 Oct 2026.",
+   "curated": true
+  },
+  {
+   "name": "Metric views",
+   "category": "SQL and analytics",
+   "aliases": [
+    "metric view"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "metric views"
+   ],
+   "note": "[v] Publishing to Power BI GA 8 Dec 2026; sharing metric views with OpenSharing GA 24 Sep 2026.",
+   "curated": true
+  },
+  {
+   "name": "Lakehouse Federation",
+   "category": "SQL and analytics",
+   "aliases": [
+    "query federation",
+    "catalog federation",
+    "federated queries"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks Marketplace",
+   "category": "Sharing",
+   "aliases": [
+    "Marketplace"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Data classification",
+   "category": "Governance",
+   "aliases": [
+    "Data Classification"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Processes Japan workspace data within Japan since 8 Dec 2026.",
+   "curated": true
+  },
+  {
+   "name": "Data profiling",
+   "category": "Governance",
+   "aliases": [],
+   "old_names": [
+    "Lakehouse Monitoring"
+   ],
+   "label_aliases": [
+    "Lakehouse Monitoring"
+   ],
+   "note": "[v] Docs rename table (9 Dec 2026).",
+   "curated": true
+  },
+  {
+   "name": "Data quality monitoring",
+   "category": "Governance",
+   "aliases": [
+    "anomaly detection"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Attribute-based access control",
+   "category": "Governance",
+   "aliases": [
+    "ABAC"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "ABAC"
+   ],
+   "note": "[v] GA 28 Apr 2026.",
+   "curated": true
+  },
+  {
+   "name": "External lineage",
+   "category": "Governance",
+   "aliases": [],
+   "old_names": [
+    "Bring Your Own Lineage"
+   ],
+   "label_aliases": [
+    "Bring Your Own Lineage"
+   ],
+   "note": "[v] GA 8 Jun 2026.",
+   "curated": true
+  },
+  {
+   "name": "System tables",
+   "category": "Governance",
+   "aliases": [
+    "system.billing",
+    "system.access"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Attributed cost system table (`system.billing.attributed_cost`) is in Beta (8 Dec 2026).",
+   "curated": true
+  },
+  {
+   "name": "Lakewatch",
+   "category": "Governance",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Beta since 9 Nov 2026: ingest security logs into governed tables, run detection rules, investigate and respond to alerts. Do not draw it as GA.",
+   "curated": true
+  },
+  {
+   "name": "Compliance security profile",
+   "category": "Governance",
+   "aliases": [
+    "enhanced security and compliance"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Unity Gateway",
+   "category": "AI and ML",
+   "aliases": [
+    "AI governance gateway"
+   ],
+   "old_names": [
+    "AI Gateway",
+    "Unity AI Gateway",
+    "Mosaic AI Gateway"
+   ],
+   "label_aliases": [],
+   "note": "[v] GA 4 Aug 2026; some capabilities (service policies, agent services) remain Beta. Governs model, MCP and agent services; part of Unity Catalog.",
+   "curated": true
+  },
+  {
+   "name": "Serverless usage policy",
+   "category": "Admin",
+   "aliases": [],
+   "old_names": [
+    "Serverless budget policy"
+   ],
+   "label_aliases": [
+    "Serverless budget policy"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Context-based ingress control",
+   "category": "Admin",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] GA for workspaces public access 21 Jul 2026.",
+   "curated": true
+  },
+  {
+   "name": "AWS PrivateLink",
+   "category": "Admin",
+   "aliases": [
+    "PrivateLink"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "Databricks front-end and back-end private connectivity on AWS [v: networking overview].",
+   "curated": true
+  },
+  {
+   "name": "Network connectivity configuration",
+   "category": "Admin",
+   "aliases": [
+    "NCC"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "NCC"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Agent Bricks",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [
+    "Agent Bricks"
+   ],
+   "note": "[v] Since 27 Mar 2026 the Agent Bricks page is the umbrella for all Databricks AI capabilities.",
+   "curated": true
+  },
+  {
+   "name": "Knowledge Assistant",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [
+    "Knowledge Assistant"
+   ],
+   "note": "[v] GA 13 Jan 2026; **legacy** since 12 Oct 2026 (recommended: Agent Bricks CLI for code agents, Genie Agents for no-code).",
+   "curated": true
+  },
+  {
+   "name": "Supervisor Agent",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [
+    "Multi-Agent Supervisor"
+   ],
+   "label_aliases": [
+    "Multi-Agent Supervisor"
+   ],
+   "note": "[v] Renamed 5 Feb 2026, GA 10 Feb 2026, **legacy** since 12 Oct 2026.",
+   "curated": true
+  },
+  {
+   "name": "Agent Bricks CLI",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Named in the 12 Oct 2026 release note as the recommended route for new agents written in code.",
+   "curated": true
+  },
+  {
+   "name": "Model Serving",
+   "category": "AI and ML",
+   "aliases": [
+    "serving endpoint",
+    "serving endpoints"
+   ],
+   "old_names": [
+    "Mosaic AI Model Serving",
+    "Serverless Real-Time Inference"
+   ],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Foundation Model APIs",
+   "category": "AI and ML",
+   "aliases": [
+    "Foundation Model API",
+    "Databricks-hosted models"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Hosted models are retired on a published schedule (for example Claude Sonnet 4.5 on 15 Mar 2027, GPT-5 and GPT-5 mini on 11 Dec 2026, Gemini 3.7 Flash on 14 Jan 2027, per release notes of 17 to 23 Nov 2026): check the model, not the product.",
+   "curated": true
+  },
+  {
+   "name": "Foundation Model Fine-tuning",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [
+    "Foundation Model Training"
+   ],
+   "label_aliases": [
+    "Foundation Model Training"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks Model Training",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [
+    "Mosaic AI Model Training"
+   ],
+   "label_aliases": [
+    "Mosaic AI Model Training"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks AI Search",
+   "category": "AI and ML",
+   "aliases": [
+    "AI Search",
+    "AI Search index"
+   ],
+   "old_names": [
+    "Mosaic AI Vector Search",
+    "Databricks Vector Search",
+    "Vector Search"
+   ],
+   "label_aliases": [],
+   "note": "[v] Renamed 1 Jun 2026 (full-text indexes need no vectors); AI Search High QPS GA 15 Jul 2026.",
+   "curated": true
+  },
+  {
+   "name": "AI Functions",
+   "category": "AI and ML",
+   "aliases": [
+    "ai_query",
+    "ai_extract",
+    "ai_parse_document",
+    "ai_classify",
+    "ai_embed"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] ai_parse_document GA 16 Apr 2026; AI Functions REST API GA 27 Aug 2026; ai_embed Beta 24 Nov 2026.",
+   "curated": true
+  },
+  {
+   "name": "Managed MCP servers",
+   "category": "AI and ML",
+   "aliases": [
+    "MCP servers",
+    "managed MCP"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Public Preview on 27 Jan 2026; check the current release note.",
+   "curated": true
+  },
+  {
+   "name": "MLflow",
+   "category": "AI and ML",
+   "aliases": [
+    "MLflow tracing",
+    "MLflow experiments"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] MLflow trace storage in Unity Catalog GA 16 Jul 2026.",
+   "curated": true
+  },
+  {
+   "name": "Feature Store",
+   "category": "AI and ML",
+   "aliases": [
+    "Databricks Feature Store"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Production monitoring",
+   "category": "AI and ML",
+   "aliases": [],
+   "old_names": [
+    "Lakehouse Monitoring for GenAI"
+   ],
+   "label_aliases": [
+    "Lakehouse Monitoring for GenAI"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks Apps",
+   "category": "Apps and operational data",
+   "aliases": [
+    "Apps"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Compute sizing GA 28 Jan 2026.",
+   "curated": true
+  },
+  {
+   "name": "Lakebase",
+   "category": "Apps and operational data",
+   "aliases": [
+    "Lakebase Postgres",
+    "Databricks Lakebase"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Managed Postgres for OLTP; streaming sink GA 17 Nov 2026; Terraform resources GA 23 Nov 2026; available in three more regions 20 Nov 2026; Postgres migration into Lakebase Beta 24 Nov 2026.",
+   "curated": true
+  },
+  {
+   "name": "Lakebase Change Data Feed",
+   "category": "Apps and operational data",
+   "aliases": [],
+   "old_names": [
+    "Lakehouse sync"
+   ],
+   "label_aliases": [
+    "Lakehouse sync"
+   ],
+   "note": "[v] Docs rename table.",
+   "curated": true
+  },
+  {
+   "name": "Lakebase Insights",
+   "category": "Apps and operational data",
+   "aliases": [],
+   "old_names": [
+    "Lakebase Advanced Postgres Telemetry"
+   ],
+   "label_aliases": [
+    "Lakebase Advanced Postgres Telemetry"
+   ],
+   "note": "[v] Docs rename table.",
+   "curated": true
+  },
+  {
+   "name": "OpenSharing",
+   "category": "Sharing",
+   "aliases": [
+    "Open sharing"
+   ],
+   "old_names": [
+    "Delta Sharing"
+   ],
+   "label_aliases": [],
+   "note": "[v] 10 Jun 2026 release note: \"Delta Sharing is now OpenSharing\" (open standard, on GitHub and native on Databricks).",
+   "curated": true
+  },
+  {
+   "name": "Clean Rooms",
+   "category": "Sharing",
+   "aliases": [
+    "Databricks Clean Rooms"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Declarative Automation Bundles",
+   "category": "Developer tools",
+   "aliases": [
+    "DABs",
+    "bundles"
+   ],
+   "old_names": [
+    "Databricks Asset Bundles",
+    "Asset Bundles"
+   ],
+   "label_aliases": [],
+   "note": "[v] Renamed 16 Mar 2026.",
+   "curated": true
+  },
+  {
+   "name": "Databricks CLI",
+   "category": "Developer tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [
+    "Databricks CLI"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks SDKs",
+   "category": "Developer tools",
+   "aliases": [
+    "Databricks SDK"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks Connect",
+   "category": "Developer tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [
+    "Databricks Connect"
+   ],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks Terraform provider",
+   "category": "Developer tools",
+   "aliases": [
+    "Terraform provider"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Databricks ODBC Driver",
+   "category": "Developer tools",
+   "aliases": [],
+   "old_names": [
+    "Simba Spark ODBC Driver"
+   ],
+   "label_aliases": [
+    "Simba Spark ODBC Driver"
+   ],
+   "note": "[v] Renamed 25 Feb 2026.",
+   "curated": true
+  },
+  {
+   "name": "Legacy features (DBFS root, Hive metastore, no-isolation shared compute)",
+   "category": "Governance",
+   "aliases": [
+    "Hive metastore",
+    "DBFS root",
+    "DBFS mounts",
+    "no-isolation shared compute"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "note": "[v] Not available to accounts created after 18 Dec 2025; existing accounts can disable them with the Disable legacy features setting.",
+   "curated": true
+  },
+  {
+   "name": "Agent mode",
+   "category": "Other renamed",
+   "aliases": [],
+   "old_names": [
+    "Research Agent"
+   ],
+   "label_aliases": [],
+   "note": "From Databricks's rename table; no catalogue description.",
+   "curated": false
+  },
+  {
+   "name": "AI Search: Full-Text Search",
+   "category": "Other renamed",
+   "aliases": [],
+   "old_names": [
+    "Vector Search: Full-Text Search"
+   ],
+   "label_aliases": [],
+   "note": "From Databricks's rename table; no catalogue description.",
+   "curated": false
+  },
+  {
+   "name": "Disk cache",
+   "category": "Other renamed",
+   "aliases": [],
+   "old_names": [
+    "Delta cache"
+   ],
+   "label_aliases": [],
+   "note": "From Databricks's rename table; no catalogue description.",
+   "curated": false
+  },
+  {
+   "name": "Shared Serverless",
+   "category": "Other renamed",
+   "aliases": [],
+   "old_names": [
+    "Git Folder Serverless",
+    "Shared Serverless for Git Folders",
+    "Shared Serverless for Asset Bundles"
+   ],
+   "label_aliases": [],
+   "note": "From Databricks's rename table; no catalogue description.",
+   "curated": false
+  }
+ ]
+}

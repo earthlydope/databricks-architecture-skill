@@ -1,0 +1,289 @@
+{
+ "kicker": "Sample 1 of 2 \u00b7 platform topology",
+ "title": "Databricks keeps control-plane services apart from the compute that reads your own storage",
+ "subtitle": "One workspace on AWS: control plane, classic and serverless compute planes, Unity Catalog and cloud storage. Generic example, not a customer design.",
+ "footer": {
+  "doc": "Databricks Architecture skill, sample 1",
+  "ref": "Page 1 of 1",
+  "version": "v1.0",
+  "cloud": "AWS"
+ },
+ "groups": [
+  {
+   "id": "ext",
+   "type": "external",
+   "label": "Users and identity",
+   "x": 32,
+   "y": 110,
+   "w": 210,
+   "h": 665
+  },
+  {
+   "id": "dbx",
+   "type": "databricks-account",
+   "label": "Databricks-managed (Databricks account)",
+   "x": 270,
+   "y": 110,
+   "w": 620,
+   "h": 665
+  },
+  {
+   "id": "cp",
+   "type": "control-plane",
+   "label": "Control plane",
+   "parent": "dbx",
+   "x": 290,
+   "y": 150,
+   "w": 580,
+   "h": 310
+  },
+  {
+   "id": "sp",
+   "type": "serverless-plane",
+   "label": "Serverless compute plane",
+   "parent": "dbx",
+   "x": 290,
+   "y": 520,
+   "w": 580,
+   "h": 230
+  },
+  {
+   "id": "acct",
+   "type": "cloud-account",
+   "label": "Customer AWS account",
+   "x": 930,
+   "y": 110,
+   "w": 625,
+   "h": 665
+  },
+  {
+   "id": "cc",
+   "type": "classic-plane",
+   "label": "Classic compute plane (your network)",
+   "parent": "acct",
+   "x": 950,
+   "y": 150,
+   "w": 585,
+   "h": 310
+  },
+  {
+   "id": "st",
+   "type": "storage",
+   "label": "Cloud storage and access",
+   "parent": "acct",
+   "x": 950,
+   "y": 520,
+   "w": 585,
+   "h": 230
+  }
+ ],
+ "nodes": [
+  {
+   "id": "idp",
+   "kind": "external",
+   "label": "Identity provider",
+   "sub": "single sign-on",
+   "parent": "ext",
+   "x": 110,
+   "y": 400,
+   "abbr": "ID"
+  },
+  {
+   "id": "users",
+   "kind": "external",
+   "label": "Users and applications",
+   "parent": "ext",
+   "x": 110,
+   "y": 277,
+   "abbr": "US"
+  },
+  {
+   "id": "ws",
+   "product": "Workspace",
+   "label": "Workspace",
+   "sub": "UI and REST API",
+   "parent": "cp",
+   "x": 330,
+   "y": 210,
+   "abbr": "WS"
+  },
+  {
+   "id": "jobs",
+   "product": "Lakeflow Jobs",
+   "label": "Lakeflow Jobs",
+   "sub": "scheduling",
+   "parent": "cp",
+   "x": 520,
+   "y": 210
+  },
+  {
+   "id": "uc",
+   "product": "Unity Catalog",
+   "label": "Unity Catalog",
+   "sub": "governance",
+   "parent": "cp",
+   "x": 710,
+   "y": 210
+  },
+  {
+   "id": "acc",
+   "product": "Databricks account",
+   "label": "Account console",
+   "sub": "users, groups, billing",
+   "parent": "cp",
+   "x": 330,
+   "y": 330,
+   "label_w": 140
+  },
+  {
+   "id": "sys",
+   "product": "System tables",
+   "label": "System tables",
+   "sub": "observability",
+   "parent": "cp",
+   "x": 520,
+   "y": 330
+  },
+  {
+   "id": "gw",
+   "product": "Unity Gateway",
+   "label": "Unity Gateway",
+   "sub": "AI governance",
+   "parent": "cp",
+   "x": 710,
+   "y": 330
+  },
+  {
+   "id": "sc",
+   "product": "Serverless compute plane",
+   "label": "Serverless compute",
+   "sub": "notebooks, jobs",
+   "parent": "sp",
+   "x": 330,
+   "y": 580,
+   "abbr": "SC"
+  },
+  {
+   "id": "sw",
+   "product": "SQL warehouse",
+   "label": "SQL warehouse",
+   "sub": "serverless",
+   "parent": "sp",
+   "x": 520,
+   "y": 580
+  },
+  {
+   "id": "ms",
+   "product": "Model Serving",
+   "label": "Model Serving",
+   "sub": "endpoints",
+   "parent": "sp",
+   "x": 710,
+   "y": 580
+  },
+  {
+   "id": "ap",
+   "product": "All-purpose compute",
+   "label": "All-purpose compute",
+   "sub": "interactive",
+   "parent": "cc",
+   "x": 1010,
+   "y": 210,
+   "label_w": 140,
+   "abbr": "AP"
+  },
+  {
+   "id": "jc",
+   "product": "Job compute",
+   "label": "Job compute",
+   "sub": "automated runs",
+   "parent": "cc",
+   "x": 1210,
+   "y": 210
+  },
+  {
+   "id": "s3r",
+   "icon": "aws:Amazon S3",
+   "label": "Amazon S3",
+   "sub": "workspace root storage",
+   "parent": "st",
+   "x": 1010,
+   "y": 580,
+   "label_w": 150
+  },
+  {
+   "id": "s3u",
+   "icon": "aws:Amazon S3",
+   "label": "Amazon S3",
+   "sub": "Unity Catalog storage",
+   "parent": "st",
+   "x": 1210,
+   "y": 580,
+   "label_w": 150
+  },
+  {
+   "id": "iam",
+   "icon": "aws:AWS Identity and Access Management",
+   "label": "AWS IAM",
+   "sub": "roles for storage",
+   "parent": "st",
+   "x": 1410,
+   "y": 580,
+   "label_w": 130
+  }
+ ],
+ "edges": [
+  {
+   "from": "users",
+   "to": "cp",
+   "step": 1,
+   "label": "HTTPS",
+   "from_side": "r",
+   "to_side": "l",
+   "note": "Users and applications reach the workspace UI and REST API."
+  },
+  {
+   "from": "idp",
+   "to": "acc",
+   "style": "dotted",
+   "from_side": "r",
+   "to_side": "l",
+   "label": "SSO"
+  },
+  {
+   "from": "cp",
+   "to": "cc",
+   "step": 2,
+   "from_side": "r",
+   "to_side": "l",
+   "note": "The control plane sends work to classic compute in your own network over private networking options."
+  },
+  {
+   "from": "cp",
+   "to": "sp",
+   "step": 3,
+   "from_side": "b",
+   "to_side": "t",
+   "note": "The control plane runs serverless workloads in the Databricks-managed compute plane."
+  },
+  {
+   "from": "cc",
+   "to": "st",
+   "step": 4,
+   "from_side": "b",
+   "to_side": "t",
+   "note": "Classic compute reads and writes data in your storage."
+  },
+  {
+   "from": "sp",
+   "to": "st",
+   "step": 5,
+   "from_side": "r",
+   "to_side": "l",
+   "note": "Serverless compute reaches your storage through governed private connectivity and egress controls."
+  }
+ ],
+ "notes": [
+  "Front-end and back-end private connectivity, serverless egress controls and network connectivity configurations belong on the networking view (references/views-catalogue.md)."
+ ]
+}

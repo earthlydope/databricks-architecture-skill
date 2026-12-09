@@ -1,0 +1,2 @@
+id,view,gap,category,severity,evidence,fix,owner,status,date_raised
+G-001,Networking,EXAMPLE: serverless compute shown reading private storage with no egress control or private connectivity drawn,completeness,High,Topology page shows serverless compute to S3; no network connectivity configuration or egress policy on the networking page,Add the serverless connectivity path (private connectivity and egress controls) and the per-region availability check to the networking view,,open,YYYY-MM-DD

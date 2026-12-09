@@ -1,0 +1,359 @@
+{
+ "kicker": "Sample 2 of 2 \u00b7 lakehouse flow",
+ "title": "Data moves left to right through governed tables and is served to SQL, models and apps",
+ "subtitle": "Reference-style swim lanes (source, ingest, transform, serve, analysis) on AWS. Generic example, not a customer design.",
+ "footer": {
+  "doc": "Databricks Architecture skill, sample 2",
+  "ref": "Page 1 of 1",
+  "version": "v1.0",
+  "cloud": "AWS"
+ },
+ "groups": [
+  {
+   "id": "l1",
+   "type": "lane",
+   "label": "Source",
+   "x": 32,
+   "y": 108,
+   "w": 295,
+   "h": 507
+  },
+  {
+   "id": "l2",
+   "type": "lane",
+   "label": "Ingest",
+   "x": 333,
+   "y": 108,
+   "w": 295,
+   "h": 507
+  },
+  {
+   "id": "l3",
+   "type": "lane",
+   "label": "Transform and process",
+   "x": 634,
+   "y": 108,
+   "w": 295,
+   "h": 507
+  },
+  {
+   "id": "l4",
+   "type": "lane",
+   "label": "Serve",
+   "x": 935,
+   "y": 108,
+   "w": 295,
+   "h": 507
+  },
+  {
+   "id": "l5",
+   "type": "lane",
+   "label": "Analysis",
+   "x": 1236,
+   "y": 108,
+   "w": 295,
+   "h": 507
+  },
+  {
+   "id": "stg",
+   "type": "storage",
+   "label": "Cloud object storage: Delta and Apache Iceberg tables (medallion layers)",
+   "x": 32,
+   "y": 625,
+   "w": 1523,
+   "h": 135
+  },
+  {
+   "id": "gov",
+   "type": "metastore",
+   "label": "Governance and observability",
+   "x": 32,
+   "y": 770,
+   "w": 1523,
+   "h": 135
+  }
+ ],
+ "nodes": [
+  {
+   "id": "db",
+   "icon": "aws:Amazon RDS",
+   "label": "Operational databases",
+   "parent": "l1",
+   "x": 152,
+   "y": 150,
+   "label_w": 140
+  },
+  {
+   "id": "ev",
+   "icon": "aws:Amazon Kinesis Data Streams",
+   "label": "Event streams",
+   "parent": "l1",
+   "x": 152,
+   "y": 262
+  },
+  {
+   "id": "fl",
+   "icon": "aws:Amazon S3",
+   "label": "Files and logs",
+   "sub": "landing zone",
+   "parent": "l1",
+   "x": 152,
+   "y": 374
+  },
+  {
+   "id": "lc",
+   "product": "Lakeflow Connect",
+   "label": "Lakeflow Connect",
+   "sub": "managed connectors",
+   "parent": "l2",
+   "x": 453,
+   "y": 150,
+   "label_w": 140
+  },
+  {
+   "id": "zb",
+   "product": "Zerobus Ingest",
+   "label": "Zerobus Ingest",
+   "sub": "event ingest",
+   "parent": "l2",
+   "x": 453,
+   "y": 262
+  },
+  {
+   "id": "al",
+   "product": "Auto Loader",
+   "label": "Auto Loader",
+   "sub": "file ingest",
+   "parent": "l2",
+   "x": 453,
+   "y": 374
+  },
+  {
+   "id": "jb",
+   "product": "Lakeflow Jobs",
+   "label": "Lakeflow Jobs",
+   "sub": "orchestration",
+   "parent": "l3",
+   "x": 754,
+   "y": 150
+  },
+  {
+   "id": "pl",
+   "product": "Lakeflow pipelines",
+   "label": "Lakeflow pipelines",
+   "sub": "bronze, silver, gold",
+   "parent": "l3",
+   "x": 754,
+   "y": 262,
+   "label_w": 140
+  },
+  {
+   "id": "sq",
+   "product": "Databricks SQL",
+   "label": "Databricks SQL",
+   "sub": "SQL warehouse",
+   "parent": "l4",
+   "x": 1055,
+   "y": 150
+  },
+  {
+   "id": "ms",
+   "product": "Model Serving",
+   "label": "Model Serving",
+   "sub": "real-time endpoints",
+   "parent": "l4",
+   "x": 1055,
+   "y": 262,
+   "label_w": 140
+  },
+  {
+   "id": "lb",
+   "product": "Lakebase",
+   "label": "Lakebase",
+   "sub": "OLTP Postgres",
+   "parent": "l4",
+   "x": 1055,
+   "y": 374
+  },
+  {
+   "id": "ap",
+   "product": "Databricks Apps",
+   "label": "Databricks Apps",
+   "sub": "custom apps",
+   "parent": "l4",
+   "x": 1055,
+   "y": 510
+  },
+  {
+   "id": "db2",
+   "product": "AI/BI dashboards",
+   "label": "AI/BI dashboards",
+   "sub": "business reporting",
+   "parent": "l5",
+   "x": 1356,
+   "y": 150,
+   "label_w": 140
+  },
+  {
+   "id": "aia",
+   "kind": "external",
+   "label": "AI applications",
+   "parent": "l5",
+   "x": 1356,
+   "y": 262,
+   "abbr": "AI"
+  },
+  {
+   "id": "bu",
+   "kind": "external",
+   "label": "Business users",
+   "parent": "l5",
+   "x": 1356,
+   "y": 510,
+   "abbr": "BU"
+  },
+  {
+   "id": "s3",
+   "icon": "aws:Amazon S3",
+   "label": "Amazon S3",
+   "sub": "data and AI assets",
+   "parent": "stg",
+   "x": 754,
+   "y": 655
+  },
+  {
+   "id": "uc",
+   "product": "Unity Catalog",
+   "label": "Unity Catalog",
+   "sub": "access, lineage",
+   "parent": "gov",
+   "x": 250,
+   "y": 806
+  },
+  {
+   "id": "dp",
+   "product": "Data profiling",
+   "label": "Data profiling",
+   "sub": "data quality",
+   "parent": "gov",
+   "x": 550,
+   "y": 806
+  },
+  {
+   "id": "st",
+   "product": "System tables",
+   "label": "System tables",
+   "sub": "usage and audit",
+   "parent": "gov",
+   "x": 850,
+   "y": 806
+  },
+  {
+   "id": "gw",
+   "product": "Unity Gateway",
+   "label": "Unity Gateway",
+   "sub": "AI governance",
+   "parent": "gov",
+   "x": 1150,
+   "y": 806
+  }
+ ],
+ "edges": [
+  {
+   "from": "db",
+   "to": "lc",
+   "step": 1,
+   "note": "Sources feed managed connectors, event ingest and file ingest."
+  },
+  {
+   "from": "ev",
+   "to": "zb",
+   "step": 1
+  },
+  {
+   "from": "fl",
+   "to": "al",
+   "step": 1
+  },
+  {
+   "from": "lc",
+   "to": "pl",
+   "step": 2,
+   "from_side": "r",
+   "to_side": "l",
+   "note": "Ingest writes into pipelines that build bronze, silver and gold tables."
+  },
+  {
+   "from": "zb",
+   "to": "pl",
+   "step": 2
+  },
+  {
+   "from": "al",
+   "to": "pl",
+   "step": 2,
+   "from_side": "r",
+   "to_side": "l"
+  },
+  {
+   "from": "jb",
+   "to": "pl",
+   "style": "dotted",
+   "from_side": "b",
+   "to_side": "t"
+  },
+  {
+   "from": "pl",
+   "to": "s3",
+   "step": 3,
+   "style": "dotted",
+   "from_side": "b",
+   "to_side": "t",
+   "note": "Tables are stored as Delta or Iceberg in your cloud object storage."
+  },
+  {
+   "from": "pl",
+   "to": "sq",
+   "step": 4,
+   "from_side": "r",
+   "to_side": "l",
+   "note": "Gold tables are served through SQL warehouses, model endpoints and Lakebase."
+  },
+  {
+   "from": "pl",
+   "to": "ms",
+   "step": 4
+  },
+  {
+   "from": "pl",
+   "to": "lb",
+   "step": 4,
+   "from_side": "r",
+   "to_side": "l"
+  },
+  {
+   "from": "lb",
+   "to": "ap",
+   "step": 5,
+   "from_side": "b",
+   "to_side": "t",
+   "note": "Apps read operational data from Lakebase."
+  },
+  {
+   "from": "sq",
+   "to": "db2",
+   "step": 6,
+   "note": "Dashboards, AI applications and business users consume the results."
+  },
+  {
+   "from": "ms",
+   "to": "aia",
+   "step": 6
+  },
+  {
+   "from": "ap",
+   "to": "bu",
+   "step": 6
+  }
+ ]
+}

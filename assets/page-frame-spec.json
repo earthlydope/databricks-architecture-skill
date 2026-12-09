@@ -1,0 +1,50 @@
+{
+ "kicker": "Page frame",
+ "title": "Title states the answer to the one question this page asks",
+ "subtitle": "Scope line: cloud, region, environment, what is in and out of this page.",
+ "footer": {
+  "doc": "Document name",
+  "ref": "Page ref",
+  "version": "v0.1",
+  "cloud": "AWS"
+ },
+ "groups": [
+  {
+   "id": "ws",
+   "type": "workspace",
+   "label": "Databricks workspace",
+   "x": 330,
+   "y": 110,
+   "w": 700,
+   "h": 330
+  }
+ ],
+ "nodes": [
+  {
+   "id": "u",
+   "kind": "external",
+   "label": "Users",
+   "x": 60,
+   "y": 250,
+   "abbr": "US"
+  },
+  {
+   "id": "a",
+   "product": "Unity Catalog",
+   "label": "Component",
+   "sub": "role in this design",
+   "parent": "ws",
+   "x": 600,
+   "y": 250
+  }
+ ],
+ "edges": [
+  {
+   "from": "u",
+   "to": "a",
+   "step": 1,
+   "label": "protocol",
+   "note": "One sentence per numbered step."
+  }
+ ]
+}

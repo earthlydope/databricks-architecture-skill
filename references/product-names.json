@@ -1,0 +1,247 @@
+{
+ "fetched_on": "2026-12-09",
+ "source": "https://docs.databricks.com/aws/en/resources/product-name-changes",
+ "names": [
+  {
+   "current": "Agent mode",
+   "former": [
+    "Research Agent"
+   ]
+  },
+  {
+   "current": "AI Search: Full-Text Search",
+   "former": [
+    "Vector Search: Full-Text Search"
+   ]
+  },
+  {
+   "current": "AI/BI dashboards",
+   "former": [
+    "Lakeview"
+   ]
+  },
+  {
+   "current": "All-purpose compute",
+   "former": [
+    "Interactive cluster"
+   ]
+  },
+  {
+   "current": "AUTO CDC",
+   "former": [
+    "APPLY CHANGES"
+   ]
+  },
+  {
+   "current": "Catalog Explorer",
+   "former": [
+    "Data Explorer"
+   ]
+  },
+  {
+   "current": "Data + AI Platform",
+   "former": [
+    "Databricks Lakehouse Platform",
+    "Lakehouse Platform",
+    "Databricks Data Intelligence Platform",
+    "Data Intelligence Platform"
+   ]
+  },
+  {
+   "current": "Data profiling",
+   "former": [
+    "Lakehouse Monitoring"
+   ]
+  },
+  {
+   "current": "Databricks AI Search",
+   "former": [
+    "Mosaic AI Vector Search",
+    "Databricks Vector Search",
+    "Vector Search"
+   ]
+  },
+  {
+   "current": "Databricks Model Training",
+   "former": [
+    "Mosaic AI Model Training"
+   ]
+  },
+  {
+   "current": "Databricks ODBC Driver",
+   "former": [
+    "Simba Spark ODBC Driver"
+   ]
+  },
+  {
+   "current": "Databricks SQL",
+   "former": [
+    "SQL Analytics"
+   ]
+  },
+  {
+   "current": "Declarative Automation Bundles",
+   "former": [
+    "Databricks Asset Bundles"
+   ]
+  },
+  {
+   "current": "Dedicated access mode",
+   "former": [
+    "Single user access mode"
+   ]
+  },
+  {
+   "current": "Delta Lake",
+   "former": [
+    "Databricks Delta"
+   ]
+  },
+  {
+   "current": "Disk cache",
+   "former": [
+    "Delta cache"
+   ]
+  },
+  {
+   "current": "External lineage",
+   "former": [
+    "Bring Your Own Lineage"
+   ]
+  },
+  {
+   "current": "Foundation Model Fine-tuning",
+   "former": [
+    "Foundation Model Training"
+   ]
+  },
+  {
+   "current": "Genie Agents",
+   "former": [
+    "Genie Spaces"
+   ]
+  },
+  {
+   "current": "Genie Code",
+   "former": [
+    "Databricks Assistant"
+   ]
+  },
+  {
+   "current": "Genie One",
+   "former": [
+    "Databricks One"
+   ]
+  },
+  {
+   "current": "Git folders",
+   "former": [
+    "Databricks Repos"
+   ]
+  },
+  {
+   "current": "Job compute",
+   "former": [
+    "Automated cluster"
+   ]
+  },
+  {
+   "current": "Lakebase Change Data Feed",
+   "former": [
+    "Lakehouse sync"
+   ]
+  },
+  {
+   "current": "Lakebase Insights",
+   "former": [
+    "Lakebase Advanced Postgres Telemetry"
+   ]
+  },
+  {
+   "current": "Lakeflow Jobs",
+   "former": [
+    "Databricks Workflows",
+    "Databricks Jobs"
+   ]
+  },
+  {
+   "current": "Lakeflow pipeline",
+   "former": [
+    "Delta Live Tables",
+    "DLT",
+    "Lakeflow Declarative Pipelines"
+   ]
+  },
+  {
+   "current": "Lakeflow Pipelines Editor",
+   "former": [
+    "Multi-file editor"
+   ]
+  },
+  {
+   "current": "Model Serving",
+   "former": [
+    "Mosaic AI Model Serving",
+    "Serverless Real-Time Inference"
+   ]
+  },
+  {
+   "current": "OpenSharing",
+   "former": [
+    "Delta Sharing"
+   ]
+  },
+  {
+   "current": "Photon",
+   "former": [
+    "Delta Engine"
+   ]
+  },
+  {
+   "current": "Production monitoring",
+   "former": [
+    "Lakehouse Monitoring for GenAI"
+   ]
+  },
+  {
+   "current": "Serverless usage policy",
+   "former": [
+    "Serverless budget policy"
+   ]
+  },
+  {
+   "current": "Shared Serverless",
+   "former": [
+    "Git Folder Serverless",
+    "Shared Serverless for Git Folders",
+    "Shared Serverless for Asset Bundles"
+   ]
+  },
+  {
+   "current": "SQL warehouse",
+   "former": [
+    "SQL endpoint"
+   ]
+  },
+  {
+   "current": "Standard access mode",
+   "former": [
+    "Shared access mode"
+   ]
+  },
+  {
+   "current": "Supervisor Agent",
+   "former": [
+    "Multi-Agent Supervisor"
+   ]
+  },
+  {
+   "current": "Unity Gateway",
+   "former": [
+    "AI Gateway",
+    "Unity AI Gateway",
+    "Mosaic AI Gateway"
+   ]
+  }
+ ]
+}
